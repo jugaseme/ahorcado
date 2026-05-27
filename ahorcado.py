@@ -37,4 +37,15 @@ if letra_usuario in abecedario - letras_adivinadas:
     else:
         vidas = vidas - 1
         print(f"\nTu letra, {letra_usuario} no esta en la palabra.")
-    
+elif letra_usuario in letras_adivinadas:
+    print("\nYa has usado esa letra. Por favor elige otra.")
+else:
+    print("\nEsa letra no es valida. Por favor elige otra.") 
+
+if vidas == 0:
+    print(vidas_diccionario_visual[vidas])
+    print(f"Perdiste! La palabra era {palabra}")
+else:
+    print(f"Felicidades! Adivinaste la palabra {palabra}!")
+
+ahorcado()
